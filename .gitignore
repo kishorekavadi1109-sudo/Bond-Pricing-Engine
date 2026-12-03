@@ -1,0 +1,9 @@
+backend/bin/
+backend/obj/
+backend/__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
